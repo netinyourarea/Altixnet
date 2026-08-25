@@ -176,6 +176,7 @@ function Home() {
               </CTALink>
               <a
                 href="tel:+18884788140"
+                onClick={() => window.gtag_report_conversion?.()}
                 className="inline-flex min-h-11 items-center justify-center rounded-full glass px-7 text-sm font-semibold tracking-wide text-ink-foreground transition-all duration-300 hover:-translate-y-0.5"
               >
                 Call (888) 478-8140
@@ -439,6 +440,7 @@ function Home() {
               <CTALink to="/contact">Check Availability</CTALink>
               <a
                 href="tel:+18884788140"
+                onClick={() => window.gtag_report_conversion?.()}
                 className="inline-flex min-h-11 items-center justify-center rounded-full glass px-7 text-sm font-semibold tracking-wide text-ink-foreground transition-all duration-300 hover:-translate-y-0.5"
               >
                 Call (888) 478-8140
@@ -523,6 +525,7 @@ function Home() {
               </Link>
               <a
                 href="tel:+18884788140"
+                onClick={() => window.gtag_report_conversion?.()}
                 className="inline-flex min-h-11 items-center justify-center rounded-full border border-white/60 px-7 text-sm font-semibold text-white transition-transform hover:-translate-y-0.5"
               >
                 Call (888) 478-8140

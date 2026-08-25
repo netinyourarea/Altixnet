@@ -52,7 +52,7 @@ function ContactPage() {
             <ul className="mt-8 space-y-5 text-sm">
               <li className="flex items-start gap-3">
                 <Phone className="mt-0.5 h-4 w-4 shrink-0 text-primary" />
-                <a href="tel:+18884788140" className="hover:text-primary">
+                <a href="tel:+18884788140" className="hover:text-primary" onClick={() => window.gtag_report_conversion?.()}>
                   (888) 478-8140
                 </a>
               </li>
@@ -126,6 +126,7 @@ function ContactPage() {
                     </button>
                     <a
                       href="tel:+18884788140"
+                      onClick={() => window.gtag_report_conversion?.()}
                       className="inline-flex min-h-11 items-center justify-center rounded-full border border-primary/30 px-7 text-sm font-semibold text-primary transition-colors hover:bg-accent"
                     >
                       Call (888) 478-8140

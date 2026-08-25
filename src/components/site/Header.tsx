@@ -59,6 +59,7 @@ export function Header() {
           ))}
           <a
             href="tel:+18884788140"
+            onClick={() => window.gtag_report_conversion?.()}
             className={cn(
               "ml-2 inline-flex min-h-10 items-center rounded-full px-5 text-sm font-semibold transition-colors",
               scrolled
@@ -115,6 +116,7 @@ export function Header() {
             </Link>
             <a
               href="tel:+18884788140"
+            onClick={() => window.gtag_report_conversion?.()}
               className="mt-3 inline-flex min-h-11 items-center justify-center rounded-full border border-primary/30 px-5 text-sm font-semibold text-primary"
             >
               Call (888) 478-8140

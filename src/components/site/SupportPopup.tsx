@@ -39,12 +39,14 @@ export function SupportPopup() {
 
         <a
           href={PHONE_HREF}
+          onClick={() => window.gtag_report_conversion?.()}
           className="mt-6 inline-flex min-h-11 w-full items-center justify-center rounded-full bg-primary px-7 text-sm font-semibold text-primary-foreground transition-colors hover:bg-violet"
         >
           CALL SUPPORT NOW
         </a>
         <a
           href={PHONE_HREF}
+          onClick={() => window.gtag_report_conversion?.()}
           className="mt-3 block text-sm font-semibold text-primary hover:underline"
         >
           {PHONE_DISPLAY}
