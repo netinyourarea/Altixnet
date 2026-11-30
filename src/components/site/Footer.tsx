@@ -74,8 +74,8 @@ export function Footer() {
             <ul className="mt-5 space-y-4 text-sm text-ink-foreground/80">
               <li className="flex items-start gap-3">
                 <Phone className="mt-0.5 h-4 w-4 shrink-0" />
-                <a href="tel:+18884788140" className="hover:text-white" onClick={() => window.gtag_report_conversion?.()}>
-                  (888) 478-8140
+                <a href="tel:+18885195755" className="hover:text-white" onClick={() => window.gtag_report_conversion?.()}>
+                  (888) 519-5755
                 </a>
               </li>
               <li className="flex items-start gap-3">
