@@ -58,7 +58,7 @@ export function Header() {
             </Link>
           ))}
           <a
-            href="tel:+18885195755"
+            href="tel:+18883172489"
             onClick={() => window.gtag_report_conversion?.()}
             className={cn(
               "ml-2 inline-flex min-h-10 items-center rounded-full px-5 text-sm font-semibold transition-colors",
@@ -67,7 +67,7 @@ export function Header() {
                 : "border border-white/30 text-white hover:bg-white/10",
             )}
           >
-            (888) 519-5755
+            (888) 317-2489
           </a>
           <Link
             to="/contact"
@@ -115,11 +115,11 @@ export function Header() {
               Check Availability
             </Link>
             <a
-              href="tel:+18885195755"
+              href="tel:+18883172489"
             onClick={() => window.gtag_report_conversion?.()}
               className="mt-3 inline-flex min-h-11 items-center justify-center rounded-full border border-primary/30 px-5 text-sm font-semibold text-primary"
             >
-              Call (888) 519-5755
+              Call (888) 317-2489
             </a>
           </nav>
         </div>

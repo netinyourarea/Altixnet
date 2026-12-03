@@ -1,8 +1,8 @@
 import { useEffect, useState } from "react";
 import { PhoneCall, X } from "lucide-react";
 
-const PHONE_DISPLAY = "(888) 519-5755";
-const PHONE_HREF = "tel:+18885195755";
+const PHONE_DISPLAY = "(888) 317-2489";
+const PHONE_HREF = "tel:+18883172489";
 
 export function SupportPopup() {
   const [visible, setVisible] = useState(false);

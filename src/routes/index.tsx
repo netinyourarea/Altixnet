@@ -175,11 +175,11 @@ function Home() {
                 Check Availability <ArrowRight className="ml-2 h-4 w-4" />
               </CTALink>
               <a
-                href="tel:+18885195755"
+                href="tel:+18883172489"
                 onClick={() => window.gtag_report_conversion?.()}
                 className="inline-flex min-h-11 items-center justify-center rounded-full glass px-7 text-sm font-semibold tracking-wide text-ink-foreground transition-all duration-300 hover:-translate-y-0.5"
               >
-                Call (888) 519-5755
+                Call (888) 317-2489
               </a>
               <CTALink to="/internet" variant="ghost-dark">
                 Explore Services
@@ -439,11 +439,11 @@ function Home() {
             <div className="mt-10 flex flex-wrap gap-3">
               <CTALink to="/contact">Check Availability</CTALink>
               <a
-                href="tel:+18885195755"
+                href="tel:+18883172489"
                 onClick={() => window.gtag_report_conversion?.()}
                 className="inline-flex min-h-11 items-center justify-center rounded-full glass px-7 text-sm font-semibold tracking-wide text-ink-foreground transition-all duration-300 hover:-translate-y-0.5"
               >
-                Call (888) 519-5755
+                Call (888) 317-2489
               </a>
               <CTALink to="/wifi" variant="ghost-dark">
                 Wi-Fi guidance
@@ -524,11 +524,11 @@ function Home() {
                 Check Availability
               </Link>
               <a
-                href="tel:+18885195755"
+                href="tel:+18883172489"
                 onClick={() => window.gtag_report_conversion?.()}
                 className="inline-flex min-h-11 items-center justify-center rounded-full border border-white/60 px-7 text-sm font-semibold text-white transition-transform hover:-translate-y-0.5"
               >
-                Call (888) 519-5755
+                Call (888) 317-2489
               </a>
               <CTALink to="/about" variant="ghost-dark">
                 About Altix Net
