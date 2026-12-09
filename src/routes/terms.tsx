@@ -24,11 +24,11 @@ export const Route = createFileRoute("/terms")({
 const sections = [
   {
     title: "Who we are",
-    body: "Altix Net is an independent, third-party information and assistance platform. We are not an internet, cable, or streaming service provider, and we do not own or operate network infrastructure.",
+    body: "Altix Net is an independent technical assistance company. We are not an internet, cable, or streaming service provider, we are not affiliated with or endorsed by any provider, and we do not own or operate network infrastructure. We do not have access to provider accounts and cannot restore services that a provider has disconnected.",
   },
   {
     title: "No guarantee of service",
-    body: "Availability, pricing and speeds referenced on this site are illustrative and subject to change by the providers themselves. We do not guarantee that any specific plan, price or speed will be available at your address.",
+    body: "Speeds, pricing and availability referenced on this site are illustrative and set by the providers themselves. We do not guarantee that any issue can be resolved, or that any specific plan, price or speed will be available at your address.",
   },
   {
     title: "Acceptable use",

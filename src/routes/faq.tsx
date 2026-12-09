@@ -12,7 +12,7 @@ export const Route = createFileRoute("/faq")({
       {
         name: "description",
         content:
-          "Answers to common questions about how Altix Net's assistance and comparison service works.",
+          "Answers to common questions about how Altix Net's independent internet, Wi-Fi and cable technical assistance works.",
       },
       { property: "og:title", content: "FAQ — Altix Net" },
       { property: "og:url", content: "/faq" },
@@ -25,23 +25,27 @@ export const Route = createFileRoute("/faq")({
 const faqs = [
   {
     q: "Are you an internet or cable provider?",
-    a: "No. Altix Net is an independent information and assistance platform. We help you explore and compare options; providers deliver the actual service.",
+    a: "No. Altix Net is an independent technical assistance company. We are not affiliated with or endorsed by any internet or cable provider, and we are not their official customer-support department.",
+  },
+  {
+    q: "What kinds of problems do you help with?",
+    a: "Slow internet, dropped or no connection, router and modem problems, Wi-Fi not connecting or dropping, cable TV signal problems and streaming issues.",
   },
   {
     q: "Does using Altix Net cost anything?",
-    a: "Our guidance and comparison assistance is free to use. Any service you choose is billed by that provider under their own terms.",
+    a: "Any applicable service fees are explained before you agree to anything. Your internet or cable service itself is billed by your provider under their own terms.",
   },
   {
-    q: "Can you promise a specific speed or price?",
-    a: "No. Availability, speeds and pricing are set by providers and can vary by address, equipment and time. We give you an honest, plain-language framework to compare with.",
+    q: "Can you access my provider account or restore a disconnected service?",
+    a: "No. We can't access your provider account, and we can't reconnect a service your provider has disconnected. We help you understand the issue and your troubleshooting options, including when the fix has to come from your provider.",
   },
   {
-    q: "How do you make recommendations?",
-    a: "We ask about your household — number of devices, streaming habits, budget — and match that against publicly available provider information for your area.",
+    q: "Which providers do you support?",
+    a: "Tell us who your internet or cable provider is when you call and we'll explain how we can help. Provider names mentioned on this site are used only to describe the kind of problem you're having and do not imply any relationship with them.",
   },
   {
     q: "What happens after I contact you?",
-    a: "A member of our team follows up to walk through your options. There's no obligation to sign up for anything.",
+    a: "A member of our team speaks with you about the problem you're having and your options. There's no obligation to continue.",
   },
   {
     q: "Do you sell my information?",
@@ -55,7 +59,7 @@ function FaqPage() {
       <PageHero
         eyebrow="FAQ"
         title="Straight answers to the questions we hear most."
-        lead="If something here doesn't cover your situation, reach out — a real person will walk you through it."
+        lead="If something here doesn't cover your situation, call us — a real person will talk it through with you."
         image={coverageImg}
         alt="Abstract violet network of connected nodes over a city"
       />

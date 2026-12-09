@@ -9,13 +9,13 @@ import { CTALink, Disclaimer, Eyebrow, Section } from "@/components/site/primiti
 export const Route = createFileRoute("/wifi")({
   head: () => ({
     meta: [
-      { title: "Wi-Fi & Connectivity — Altix Net" },
+      { title: "Wi-Fi & Router Help — Altix Net" },
       {
         name: "description",
         content:
-          "Coverage, mesh layouts and router placement guidance for homes of every shape, from real assistance — not a sales script.",
+          "Wi-Fi not connecting or dropping? Router or modem not working? Get independent assistance with troubleshooting options.",
       },
-      { property: "og:title", content: "Wi-Fi & Connectivity — Altix Net" },
+      { property: "og:title", content: "Wi-Fi & Router Help — Altix Net" },
       { property: "og:url", content: "/wifi" },
     ],
     links: [{ rel: "canonical", href: "/wifi" }],
@@ -45,19 +45,19 @@ function WifiPage() {
   return (
     <>
       <PageHero
-        eyebrow="Wi-Fi & connectivity"
-        title="A network that stays calm, even with dozens of devices."
-        lead="Slow Wi-Fi is rarely a speed problem. We walk through router placement, mesh layouts and device load so your home network actually keeps up."
+        eyebrow="Wi-Fi & router help"
+        title="Wi-Fi not connecting, or keeps dropping?"
+        lead="Router troubleshooting, modem not working, slow Wi-Fi or dead spots — speak with our assistance team about what's going on. Independent assistance, not your internet provider."
         image={wifiImg}
         alt="Wireless signal visualized through a home floor plan"
       >
-        <CTALink to="/contact">Get a Wi-Fi walkthrough</CTALink>
+        <CTALink to="/contact">Request a callback</CTALink>
         <a
           href="tel:+18883172489"
           onClick={() => window.gtag_report_conversion?.()}
           className="ml-3 inline-flex min-h-11 items-center justify-center rounded-full border border-primary/30 px-7 text-sm font-semibold text-primary transition-all duration-300 hover:-translate-y-0.5 hover:bg-accent"
         >
-          Call (888) 317-2489
+          Call Now for Assistance · (888) 317-2489
         </a>
       </PageHero>
 

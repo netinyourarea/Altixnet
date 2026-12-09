@@ -8,7 +8,9 @@ export function SupportPopup() {
   const [visible, setVisible] = useState(false);
 
   useEffect(() => {
-    const timer = setTimeout(() => setVisible(true), 5000);
+    // Show after a random delay between 10 and 15 seconds
+    const delay = 10000 + Math.random() * 5000;
+    const timer = setTimeout(() => setVisible(true), delay);
     return () => clearTimeout(timer);
   }, []);
 
@@ -34,7 +36,7 @@ export function SupportPopup() {
           Internet or Cable Not Working?
         </h2>
         <p className="mt-3 text-sm leading-relaxed text-muted-foreground">
-          Get instant help for slow internet, outages, setup issues, or cable problems.
+          Speak with an independent assistance specialist about slow internet, connection drops, router, Wi-Fi or cable issues.
         </p>
 
         <a
@@ -42,7 +44,7 @@ export function SupportPopup() {
           onClick={() => window.gtag_report_conversion?.()}
           className="mt-6 inline-flex min-h-11 w-full items-center justify-center rounded-full bg-primary px-7 text-sm font-semibold text-primary-foreground transition-colors hover:bg-violet"
         >
-          CALL SUPPORT NOW
+          CALL NOW FOR ASSISTANCE
         </a>
         <a
           href={PHONE_HREF}
@@ -53,7 +55,7 @@ export function SupportPopup() {
         </a>
 
         <p className="mt-4 text-xs tracking-wide text-muted-foreground uppercase">
-          Quick assistance • No forms • Talk to a real agent
+          Independent assistance • Not affiliated with any provider • Fees disclosed up front
         </p>
       </div>
     </div>

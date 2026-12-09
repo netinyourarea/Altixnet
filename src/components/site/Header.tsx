@@ -73,7 +73,7 @@ export function Header() {
             to="/contact"
             className="inline-flex min-h-10 items-center rounded-full bg-primary px-5 text-sm font-semibold text-primary-foreground transition-colors hover:bg-violet"
           >
-            Check Availability
+            Request a Callback
           </Link>
         </nav>
 
@@ -112,7 +112,7 @@ export function Header() {
               onClick={() => setOpen(false)}
               className="mt-4 inline-flex min-h-11 items-center justify-center rounded-full bg-primary px-5 text-sm font-semibold text-primary-foreground"
             >
-              Check Availability
+              Request a Callback
             </Link>
             <a
               href="tel:+18883172489"

@@ -9,13 +9,13 @@ import { CTALink, Disclaimer, Eyebrow, Section } from "@/components/site/primiti
 export const Route = createFileRoute("/streaming")({
   head: () => ({
     meta: [
-      { title: "Streaming — Altix Net" },
+      { title: "Streaming & Buffering Help — Altix Net" },
       {
         name: "description",
         content:
-          "Work out which streaming apps, devices and internet speeds fit the way your household actually watches.",
+          "Streaming buffering or apps not loading? Get independent assistance working out whether it's your connection, Wi-Fi or device.",
       },
-      { property: "og:title", content: "Streaming — Altix Net" },
+      { property: "og:title", content: "Streaming & Buffering Help — Altix Net" },
       { property: "og:url", content: "/streaming" },
     ],
     links: [{ rel: "canonical", href: "/streaming" }],
@@ -27,17 +27,17 @@ const guidance = [
   {
     icon: Tv2,
     title: "Devices",
-    copy: "Smart TVs, streaming sticks and consoles all handle apps differently — we help you pick what fits your setup.",
+    copy: "Smart TVs, streaming sticks and consoles each have their own quirks — we help you tell a device problem from a connection problem.",
   },
   {
     icon: Film,
-    title: "Services",
-    copy: "From live-TV bundles to on-demand libraries, we compare what each service actually offers before you subscribe.",
+    title: "Apps",
+    copy: "Apps that crash, won't sign in or keep buffering — we help you narrow down whether the cause is the app, the device or your network.",
   },
   {
     icon: Smartphone,
     title: "Multi-device streaming",
-    copy: "Households with several simultaneous streams need enough upload and download headroom — we help you size it right.",
+    copy: "Several streams at once can overload a connection or router. We help you see whether that's what's happening.",
   },
 ];
 
@@ -45,27 +45,27 @@ function StreamingPage() {
   return (
     <>
       <PageHero
-        eyebrow="Streaming"
-        title="Picking apps and devices without the guesswork."
-        lead="Streaming looks simple until you're choosing between a dozen services and three device ecosystems. We help you match the right combination to how your household actually watches."
+        eyebrow="Streaming help"
+        title="Streaming buffering, freezing or not loading?"
+        lead="Most streaming problems come back to the connection, the Wi-Fi or the device. Speak with our assistance team to work out which, and what to try. Independent assistance, not a provider."
         image={streamingImg}
         alt="Streaming interface glowing on a screen in a dark room"
       >
-        <CTALink to="/contact">Get streaming guidance</CTALink>
+        <CTALink to="/contact">Request a callback</CTALink>
         <a
           href="tel:+18883172489"
           onClick={() => window.gtag_report_conversion?.()}
           className="ml-3 inline-flex min-h-11 items-center justify-center rounded-full border border-primary/30 px-7 text-sm font-semibold text-primary transition-all duration-300 hover:-translate-y-0.5 hover:bg-accent"
         >
-          Call (888) 317-2489
+          Call Now for Assistance · (888) 317-2489
         </a>
       </PageHero>
 
       <Section>
         <Reveal>
-          <Eyebrow>Where to start</Eyebrow>
+          <Eyebrow>Where to look</Eyebrow>
           <h2 className="mt-6 max-w-2xl font-display text-4xl leading-tight font-extrabold sm:text-5xl">
-            Devices, services, and the bandwidth behind them.
+            Devices, apps, and the connection behind them.
           </h2>
         </Reveal>
         <ul className="mt-14 grid gap-5 md:grid-cols-3">

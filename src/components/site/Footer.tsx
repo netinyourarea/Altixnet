@@ -14,8 +14,8 @@ export function Footer() {
               <span className="font-display text-lg font-extrabold">Altix Net</span>
             </div>
             <p className="mt-5 max-w-sm text-sm leading-relaxed text-ink-foreground/70">
-              An independent platform that helps households explore, compare and understand cable,
-              internet, TV and streaming options available at their address.
+              Independent technical assistance for internet, Wi-Fi, router and cable problems. Not
+              affiliated with or endorsed by any internet or cable provider.
             </p>
           </div>
 
@@ -25,10 +25,10 @@ export function Footer() {
             </h3>
             <ul className="mt-5 space-y-3 text-sm">
               {[
-                { to: "/internet", label: "Internet Services" },
-                { to: "/cable-tv", label: "Cable & TV" },
-                { to: "/streaming", label: "Streaming" },
-                { to: "/wifi", label: "Wi-Fi & Connectivity" },
+                { to: "/internet", label: "Slow or No Internet" },
+                { to: "/cable-tv", label: "Cable TV Issues" },
+                { to: "/streaming", label: "Streaming Problems" },
+                { to: "/wifi", label: "Router, Modem & Wi-Fi" },
               ].map((l) => (
                 <li key={l.to}>
                   <Link
@@ -97,7 +97,7 @@ export function Footer() {
         </div>
 
         <div className="mt-8 flex flex-col gap-3 border-t border-white/10 pt-6 text-xs text-ink-foreground/60 sm:flex-row sm:items-center sm:justify-between">
-          <p>© {new Date().getFullYear()} Altix Net. Independent assistance platform.</p>
+          <p>© {new Date().getFullYear()} Altix Net. Independent technical assistance.</p>
           <p>Not an ISP. Not affiliated with any provider.</p>
         </div>
       </div>

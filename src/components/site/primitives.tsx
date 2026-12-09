@@ -75,12 +75,14 @@ export function Disclaimer({ tone = "light" }: { tone?: "light" | "dark" }) {
           : "border-white/15 bg-white/5 text-ink-foreground/70",
       )}
     >
-      <strong className="font-semibold">Third-party disclaimer:</strong> Altix Net is an independent
-      information and assistance platform. We are not an internet, cable, or streaming service
-      provider, we are not affiliated with, authorized by, or endorsed by any provider, and we do
-      not own or operate any network infrastructure. Service names and trademarks belong to their
-      respective owners. Availability, pricing, and features are set by the providers themselves and
-      may change at any time.
+      <strong className="font-semibold">Independent service disclaimer:</strong> Altix Net provides
+      independent technical assistance. We are not an internet, cable, or streaming service
+      provider, we are not affiliated with, authorized by, or endorsed by any internet or cable
+      provider, and we are not a provider's official customer-support department. We do not have
+      access to provider accounts and cannot restore a service that a provider has disconnected.
+      Provider names and trademarks belong to their respective owners and are mentioned only to
+      describe the type of issue you may be experiencing. Any applicable service fees are explained
+      before you agree to anything.
     </p>
   );
 }

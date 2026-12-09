@@ -9,13 +9,13 @@ import { CTALink, Disclaimer, Eyebrow, Section } from "@/components/site/primiti
 export const Route = createFileRoute("/cable-tv")({
   head: () => ({
     meta: [
-      { title: "Cable & TV — Altix Net" },
+      { title: "Cable TV Not Working? — Altix Net" },
       {
         name: "description",
         content:
-          "Compare channel line-ups, equipment requirements and bundle structures for cable TV providers side by side.",
+          "Cable TV not working or signal problems? Get independent assistance understanding the issue and your troubleshooting options.",
       },
-      { property: "og:title", content: "Cable & TV — Altix Net" },
+      { property: "og:title", content: "Cable TV Not Working? — Altix Net" },
       { property: "og:url", content: "/cable-tv" },
     ],
     links: [{ rel: "canonical", href: "/cable-tv" }],
@@ -26,18 +26,18 @@ export const Route = createFileRoute("/cable-tv")({
 const topics = [
   {
     icon: Tv,
-    title: "Channel line-ups",
-    copy: "Sports, local, premium and international packages vary widely — we help you compare what's actually included.",
+    title: "Signal problems",
+    copy: "Pixelation, freezing or \"no signal\" messages often trace back to cabling, splitters or equipment rather than the channel line-up.",
   },
   {
     icon: Layers,
-    title: "Bundle structures",
-    copy: "Understand how internet, TV and phone bundles are priced, and what happens once the introductory rate ends.",
+    title: "Cable & internet together",
+    copy: "When TV and internet share the same line, one fault can affect both. We help you work out where to look first.",
   },
   {
     icon: Clapperboard,
-    title: "Equipment",
-    copy: "Set-top boxes, DVR storage and rental fees explained, so there are no surprises on your first bill.",
+    title: "Boxes & equipment",
+    copy: "Set-top boxes, remotes and connections that won't cooperate — we help you check the basics and know when your provider needs to step in.",
   },
 ];
 
@@ -45,19 +45,19 @@ function CableTvPage() {
   return (
     <>
       <PageHero
-        eyebrow="Cable & TV"
-        title="Channel line-ups and bundles, compared honestly."
-        lead="From premium sports tiers to basic local packages, we break cable TV down into terms you can compare across providers."
+        eyebrow="Cable TV help"
+        title="Cable TV not working or losing signal?"
+        lead="Pixelation, missing channels, a box that won't start — speak with our assistance team to understand the likely cause and what to try. Independent assistance, not your cable provider."
         image={cableImg}
         alt="Living room with a large television glowing in violet light"
       >
-        <CTALink to="/contact">Compare packages</CTALink>
+        <CTALink to="/contact">Request a callback</CTALink>
         <a
           href="tel:+18883172489"
           onClick={() => window.gtag_report_conversion?.()}
           className="ml-3 inline-flex min-h-11 items-center justify-center rounded-full border border-primary/30 px-7 text-sm font-semibold text-primary transition-all duration-300 hover:-translate-y-0.5 hover:bg-accent"
         >
-          Call (888) 317-2489
+          Call Now for Assistance · (888) 317-2489
         </a>
       </PageHero>
 
@@ -65,7 +65,7 @@ function CableTvPage() {
         <Reveal>
           <Eyebrow>What we help with</Eyebrow>
           <h2 className="mt-6 max-w-2xl font-display text-4xl leading-tight font-extrabold sm:text-5xl">
-            Three things that actually change your bill.
+            Three common cable TV problems.
           </h2>
         </Reveal>
         <ul className="mt-14 grid gap-5 md:grid-cols-3">
@@ -88,12 +88,12 @@ function CableTvPage() {
           <div className="rounded-[2.5rem] border border-border bg-card p-8 sm:p-14">
             <Eyebrow>A quick note</Eyebrow>
             <h2 className="mt-6 font-display text-3xl leading-tight font-extrabold sm:text-4xl">
-              Cord-cutting isn't always cheaper.
+              Some fixes have to come from your provider.
             </h2>
             <p className="mt-5 max-w-2xl text-base leading-relaxed text-muted-foreground">
-              Stacking several streaming subscriptions can cost more than a traditional cable
-              package, depending on what your household actually watches. We'll walk through the
-              real math for your situation before you decide.
+              If an outage or fault is on your provider's side of the line, we'll tell you so and
+              help you understand your next steps. We can't access provider accounts or promise to
+              restore a disconnected service.
             </p>
           </div>
         </Reveal>

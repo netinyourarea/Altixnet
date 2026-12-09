@@ -28,7 +28,7 @@ const sections = [
   },
   {
     title: "How we use it",
-    body: "We use your information to respond to your request, provide comparison guidance, and improve this website. We do not sell your personal information to third parties.",
+    body: "We use your information to respond to your request, provide technical assistance, and improve this website. We do not sell your personal information to third parties.",
   },
   {
     title: "Sharing with providers",

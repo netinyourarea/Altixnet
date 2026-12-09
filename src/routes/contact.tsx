@@ -14,7 +14,7 @@ export const Route = createFileRoute("/contact")({
       {
         name: "description",
         content:
-          "Get in touch for free, provider-neutral help exploring cable, internet and streaming options at your address.",
+          "Get in touch for independent help with slow internet, Wi-Fi, router and cable problems.",
       },
       { property: "og:title", content: "Contact — Altix Net" },
       { property: "og:url", content: "/contact" },
@@ -36,8 +36,8 @@ function ContactPage() {
     <>
       <PageHero
         eyebrow="Contact"
-        title="Let's find out what your address can do."
-        lead="Share a few details and a member of our team will follow up with provider-neutral guidance for your area."
+        title="Tell us what's going wrong."
+        lead="Call us now, or share a few details and a member of our team will follow up about your internet, Wi-Fi, router or cable issue."
         image={workImg}
         alt="Person working at a desk with a laptop and warm light"
       />
@@ -47,7 +47,7 @@ function ContactPage() {
           <Reveal>
             <Eyebrow>Reach us directly</Eyebrow>
             <h2 className="mt-6 font-display text-3xl leading-tight font-extrabold sm:text-4xl">
-              We're happy to talk it through.
+              Speak to a support specialist.
             </h2>
             <ul className="mt-8 space-y-5 text-sm">
               <li className="flex items-start gap-3">
@@ -75,7 +75,7 @@ function ContactPage() {
                 <div className="py-10 text-center">
                   <h3 className="font-display text-2xl font-bold">Thanks — we've got it.</h3>
                   <p className="mt-3 text-sm leading-relaxed text-muted-foreground">
-                    A member of our team will follow up shortly with options for your address.
+                    A member of our team will follow up shortly about your issue.
                   </p>
                 </div>
               ) : (
@@ -101,16 +101,15 @@ function ContactPage() {
                     </label>
                   </div>
                   <label className="block text-sm font-medium">
-                    Service address
+                    Service address (optional)
                     <input
-                      required
                       type="text"
                       name="address"
                       className="mt-2 w-full rounded-xl border border-input bg-background px-4 py-2.5 text-sm outline-none focus-visible:ring-2 focus-visible:ring-ring"
                     />
                   </label>
                   <label className="block text-sm font-medium">
-                    What are you looking for?
+                    What's the problem? (slow internet, no connection, router, Wi-Fi, cable…)
                     <textarea
                       name="message"
                       rows={4}
@@ -122,14 +121,14 @@ function ContactPage() {
                       type="submit"
                       className="inline-flex min-h-11 items-center justify-center rounded-full bg-primary px-7 text-sm font-semibold text-primary-foreground transition-colors hover:bg-violet"
                     >
-                      Check Availability
+                      Request a Callback
                     </button>
                     <a
                       href="tel:+18883172489"
                       onClick={() => window.gtag_report_conversion?.()}
                       className="inline-flex min-h-11 items-center justify-center rounded-full border border-primary/30 px-7 text-sm font-semibold text-primary transition-colors hover:bg-accent"
                     >
-                      Call (888) 317-2489
+                      Call Now for Assistance · (888) 317-2489
                     </a>
                   </div>
                 </form>

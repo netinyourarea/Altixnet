@@ -34,26 +34,26 @@ export const Route = createFileRoute("/")({
 const services = [
   {
     icon: Wifi,
-    title: "Internet Services",
-    copy: "Understand fiber, cable and fixed-wireless options, and what speeds actually suit your household.",
+    title: "Slow or No Internet",
+    copy: "Internet running slow, dropping out or not connecting at all? We help you work out why and what to try next.",
     to: "/internet",
   },
   {
     icon: Tv,
-    title: "Cable & TV",
-    copy: "Compare channel line-ups, equipment requirements and bundle structures side by side.",
+    title: "Cable TV Issues",
+    copy: "Cable TV not working or picture and signal problems? Talk through the likely causes and your troubleshooting options.",
     to: "/cable-tv",
   },
   {
     icon: MonitorPlay,
-    title: "Streaming",
-    copy: "Work out which streaming apps and devices fit the way your household actually watches.",
+    title: "Streaming Problems",
+    copy: "Buffering, freezing or apps that won't load on your TV or devices — we help pin down whether it's the connection or the device.",
     to: "/streaming",
   },
   {
     icon: RouterIcon,
-    title: "Wi-Fi & Connectivity",
-    copy: "Coverage, mesh layouts and router placement guidance for homes of every shape.",
+    title: "Router, Modem & Wi-Fi",
+    copy: "Modem not working, Wi-Fi not connecting or dropping, dead spots in the house — router and Wi-Fi troubleshooting.",
     to: "/wifi",
   },
 ];
@@ -76,36 +76,36 @@ const lifeCards = [
 const benefits = [
   {
     icon: ShieldCheck,
-    title: "Provider-neutral",
-    copy: "We don't operate a network, so our guidance isn't tied to one line-up.",
+    title: "Independent & upfront",
+    copy: "We are an independent assistance company, not your internet or cable provider, and we say so clearly.",
   },
   {
     icon: Gauge,
-    title: "Plain-language comparisons",
-    copy: "Speeds, terms and equipment explained without the fine-print fog.",
+    title: "Plain-language troubleshooting",
+    copy: "Your issue and your options explained without jargon.",
   },
   {
     icon: Headphones,
-    title: "Human assistance",
-    copy: "Talk to a real person who walks through your options with you.",
+    title: "Real people on the phone",
+    copy: "Speak with a support specialist who walks through the problem with you.",
   },
   {
     icon: MapPin,
-    title: "Address-level context",
-    copy: "What's typically available where you live, not a national average.",
+    title: "Transparent terms",
+    copy: "Any applicable service fees are explained before you agree to anything.",
   },
 ];
 
 const testimonials = [
   {
     quote:
-      "I had no idea what the difference between the plans actually was. Twenty minutes on the phone and I finally understood what I was choosing.",
+      "My internet kept disconnecting and I had no idea why. Twenty minutes on the phone and I finally understood what was going on and what to try.",
     name: "Dana R.",
     place: "Round Rock, TX",
   },
   {
     quote:
-      "They were upfront that they aren't a provider, which honestly made me trust the comparison more.",
+      "They were upfront that they aren't my internet provider, which honestly made me trust the advice more.",
     name: "Marcus L.",
     place: "Columbus, OH",
   },
@@ -120,15 +120,15 @@ const testimonials = [
 const faqPreview = [
   {
     q: "Are you an internet or cable provider?",
-    a: "No. Altix Net is an independent information and assistance platform. We help you explore and compare options, and providers deliver the service.",
+    a: "No. Altix Net is an independent technical assistance company. We are not affiliated with or endorsed by any internet or cable provider, and we are not their official support department.",
   },
   {
     q: "Does using Altix Net cost anything?",
-    a: "Our guidance and comparison assistance is free to use. Any service you choose is billed by that provider under their own terms.",
+    a: "Any applicable service fees are explained before you agree to anything. Your internet or cable service itself is billed by your provider under their own terms.",
   },
   {
-    q: "Can you promise a specific speed or price?",
-    a: "No. Availability, speeds and pricing are set by providers and can vary by address, equipment and time.",
+    q: "Can you access my provider account or restore a disconnected service?",
+    a: "No. We can't access your provider account, and we can't reconnect a service that your provider has disconnected. We help you understand your issue and your troubleshooting options.",
   },
 ];
 
@@ -152,39 +152,39 @@ function Home() {
         <div className="relative mx-auto w-full max-w-7xl">
           <Reveal>
             <Eyebrow tone="dark">
-              <Sparkles className="h-3.5 w-3.5" /> Independent service guidance
+              <Sparkles className="h-3.5 w-3.5" /> Independent technical assistance
             </Eyebrow>
           </Reveal>
           <Reveal delay={120}>
-            <h1 className="mt-8 max-w-5xl font-display text-[13vw] leading-[0.92] font-extrabold tracking-tighter sm:text-7xl md:text-8xl lg:text-9xl">
-              CONNECTED
-              <br />
-              TO <span className="text-gradient">MORE.</span>
+            <h1 className="mt-8 max-w-5xl font-display text-5xl leading-[0.98] font-extrabold tracking-tighter sm:text-6xl md:text-7xl lg:text-8xl">
+              Having Internet or <span className="text-gradient">Wi-Fi Problems?</span>
             </h1>
           </Reveal>
           <Reveal delay={220}>
-            <p className="mt-8 max-w-xl text-base leading-relaxed text-ink-foreground/80 sm:text-lg">
-              Altix Net helps you explore, compare and understand the cable, internet, TV and
-              streaming options around you — then get real assistance choosing. We're a third-party
-              platform, not a provider.
+            <p className="mt-8 max-w-2xl text-base leading-relaxed text-ink-foreground/80 sm:text-lg">
+              Get assistance with your internet, router and cable connection. Experiencing slow
+              internet, connection drops, router problems or cable TV interruptions? Speak with our
+              assistance team to understand your issue and your available troubleshooting options.
             </p>
           </Reveal>
           <Reveal delay={320}>
             <div className="mt-10 flex flex-wrap gap-3">
-              <CTALink to="/contact">
-                Check Availability <ArrowRight className="ml-2 h-4 w-4" />
-              </CTALink>
               <a
                 href="tel:+18883172489"
                 onClick={() => window.gtag_report_conversion?.()}
-                className="inline-flex min-h-11 items-center justify-center rounded-full glass px-7 text-sm font-semibold tracking-wide text-ink-foreground transition-all duration-300 hover:-translate-y-0.5"
+                className="inline-flex min-h-11 items-center justify-center rounded-full bg-primary px-7 text-sm font-semibold tracking-wide text-primary-foreground shadow-[var(--shadow-soft)] transition-all duration-300 hover:-translate-y-0.5 hover:bg-violet"
               >
-                Call (888) 317-2489
+                Call Now for Assistance · (888) 317-2489
               </a>
               <CTALink to="/internet" variant="ghost-dark">
-                Explore Services
+                See What We Help With <ArrowRight className="ml-2 h-4 w-4" />
               </CTALink>
             </div>
+            <p className="mt-5 max-w-2xl text-xs leading-relaxed text-ink-foreground/65">
+              Independent technical assistance. Not affiliated with or endorsed by any internet or
+              cable provider. Any applicable service fees are disclosed before you agree to
+              anything.
+            </p>
           </Reveal>
 
           <Reveal delay={420}>
@@ -192,7 +192,7 @@ function Home() {
               {[
                 { label: "Households assisted", value: 48, suffix: "K+" },
                 { label: "Service areas covered", value: 1200, suffix: "+" },
-                { label: "Avg. comparison time", value: 12, suffix: " min" },
+                { label: "Avg. call length", value: 12, suffix: " min" },
                 { label: "Support satisfaction", value: 4.8, suffix: "/5", d: 1 },
               ].map((s) => (
                 <div key={s.label} className="min-w-0">
@@ -210,7 +210,7 @@ function Home() {
         </div>
       </section>
 
-      <TextLoop text="FAST INTERNET ✦ RELIABLE CONNECTION ✦ ENTERTAINMENT ✦ STAY CONNECTED ✦" />
+      <TextLoop text="SLOW INTERNET ✦ NO CONNECTION ✦ ROUTER & WI-FI ✦ CABLE ISSUES ✦" />
 
       {/* Service showcase */}
       <Section>
@@ -218,14 +218,15 @@ function Home() {
           <Reveal>
             <Eyebrow>What we help with</Eyebrow>
             <h2 className="mt-6 font-display text-4xl leading-tight font-extrabold sm:text-5xl">
-              Four ways to make your home
-              <span className="text-gradient"> make sense</span>.
+              Internet, cable and Wi-Fi
+              <span className="text-gradient"> troubles, sorted</span>.
             </h2>
           </Reveal>
           <Reveal delay={120}>
             <p className="text-base leading-relaxed text-muted-foreground lg:pb-3">
-              Every household weighs speed, entertainment and coverage differently. We break each
-              area down into decisions you can actually make, then help you act on them.
+              Slow internet, no connection, router problems, Wi-Fi issues or cable outages — tell us
+              what's happening and we'll help you understand the problem and the options for fixing
+              it.
             </p>
           </Reveal>
         </div>
@@ -317,30 +318,30 @@ function Home() {
         <div className="rounded-[2.5rem] border border-border bg-[image:var(--gradient-soft)] p-8 sm:p-14">
           <div className="grid gap-12 lg:grid-cols-[0.8fr_1.2fr]">
             <Reveal>
-              <Eyebrow>Why it feels different</Eyebrow>
+              <Eyebrow>How it works</Eyebrow>
               <h2 className="mt-6 font-display text-4xl leading-tight font-extrabold sm:text-5xl">
-                Clarity first,
+                Understand the problem,
                 <br />
-                <span className="text-gradient">then decisions.</span>
+                <span className="text-gradient">then the fix.</span>
               </h2>
             </Reveal>
             <div className="grid gap-x-10 gap-y-8 sm:grid-cols-2">
               {[
                 [
-                  "Compare like for like",
-                  "Plans lined up on the terms that matter: speed, contract length, equipment and what happens after the promo period.",
+                  "Tell us what's happening",
+                  "Slow speeds, dropped connections, no signal, a router that won't connect — describe it in your own words.",
                 ],
                 [
-                  "Understand the fine print",
-                  "We translate data caps, installation fees and equipment rental into plain sentences.",
+                  "We narrow down the cause",
+                  "Modem, router, Wi-Fi, cabling or something your provider needs to look at — we help you work out which.",
                 ],
                 [
-                  "Coverage, honestly",
-                  "If your address has limited options, we say so instead of overselling.",
+                  "Your options, explained",
+                  "Clear troubleshooting steps and next steps, including when the fix has to come from your provider.",
                 ],
                 [
-                  "No pressure, ever",
-                  "You leave with information whether you sign up for anything or not.",
+                  "Honest about limits",
+                  "We can't access provider accounts or promise to restore a service we don't control, and we'll tell you so.",
                 ],
               ].map(([t, c], i) => (
                 <Reveal key={t} delay={i * 90}>
@@ -427,26 +428,25 @@ function Home() {
         <div className="absolute inset-0 bg-[radial-gradient(80%_80%_at_70%_50%,transparent,oklch(0.14_0.05_300/0.9))]" />
         <div className="relative mx-auto w-full max-w-7xl">
           <Reveal>
-            <Eyebrow tone="dark">Coverage & availability</Eyebrow>
+            <Eyebrow tone="dark">Provider support</Eyebrow>
             <h2 className="mt-6 max-w-3xl font-display text-4xl leading-tight font-extrabold sm:text-6xl">
-              Availability is local. So is our answer.
+              Whoever your provider is, start with a call.
             </h2>
             <p className="mt-6 max-w-xl text-base leading-relaxed text-ink-foreground/75">
-              What reaches your street depends on infrastructure that already exists there. Share
-              your address and we'll walk through what's typically offered nearby — and what the
-              trade-offs are.
+              Tell us which internet or cable provider you use and what's going wrong, and we'll
+              explain how we can help. We're an independent company, not your provider's official
+              customer-support department.
             </p>
             <div className="mt-10 flex flex-wrap gap-3">
-              <CTALink to="/contact">Check Availability</CTALink>
               <a
                 href="tel:+18883172489"
                 onClick={() => window.gtag_report_conversion?.()}
-                className="inline-flex min-h-11 items-center justify-center rounded-full glass px-7 text-sm font-semibold tracking-wide text-ink-foreground transition-all duration-300 hover:-translate-y-0.5"
+                className="inline-flex min-h-11 items-center justify-center rounded-full bg-primary px-7 text-sm font-semibold tracking-wide text-primary-foreground shadow-[var(--shadow-soft)] transition-all duration-300 hover:-translate-y-0.5 hover:bg-violet"
               >
-                Call (888) 317-2489
+                Call Now for Assistance · (888) 317-2489
               </a>
               <CTALink to="/wifi" variant="ghost-dark">
-                Wi-Fi guidance
+                Wi-Fi & router help
               </CTALink>
             </div>
           </Reveal>
@@ -504,32 +504,33 @@ function Home() {
         </div>
       </Section>
 
-      <TextLoop text="EXPLORE ✦ COMPARE ✦ UNDERSTAND ✦ GET ASSISTANCE ✦" duration={48} />
+      <TextLoop text="DESCRIBE ✦ DIAGNOSE ✦ UNDERSTAND ✦ GET ASSISTANCE ✦" duration={48} />
 
       {/* Final CTA */}
       <Section>
         <Reveal>
           <div className="rounded-[2.5rem] bg-[image:var(--gradient-brand)] px-8 py-16 text-center text-violet-foreground sm:px-14 md:py-24">
             <h2 className="mx-auto max-w-3xl font-display text-4xl leading-tight font-extrabold sm:text-6xl">
-              Let's find out what your address can do.
+              Internet or cable acting up? Let's sort it out.
             </h2>
             <p className="mx-auto mt-6 max-w-xl text-base leading-relaxed text-white/85">
-              Free, provider-neutral guidance from a team that doesn't sell you a network.
+              Speak to a support specialist about your internet, Wi-Fi, router or cable issue.
+              Independent assistance — any applicable fees are explained up front.
             </p>
             <div className="mt-10 flex flex-wrap justify-center gap-3">
-              <Link
-                to="/contact"
-                className="inline-flex min-h-11 items-center justify-center rounded-full bg-white px-7 text-sm font-semibold text-primary transition-transform hover:-translate-y-0.5"
-              >
-                Check Availability
-              </Link>
               <a
                 href="tel:+18883172489"
                 onClick={() => window.gtag_report_conversion?.()}
+                className="inline-flex min-h-11 items-center justify-center rounded-full bg-white px-7 text-sm font-semibold text-primary transition-transform hover:-translate-y-0.5"
+              >
+                Call Now · (888) 317-2489
+              </a>
+              <Link
+                to="/contact"
                 className="inline-flex min-h-11 items-center justify-center rounded-full border border-white/60 px-7 text-sm font-semibold text-white transition-transform hover:-translate-y-0.5"
               >
-                Call (888) 317-2489
-              </a>
+                Request a Callback
+              </Link>
               <CTALink to="/about" variant="ghost-dark">
                 About Altix Net
               </CTALink>
